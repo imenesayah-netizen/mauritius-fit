@@ -740,8 +740,8 @@ body {
     <div class="day-tab"      id="tab-0" onclick="switchDay(0)">SAT<span class="tab-sub">Arrive</span><div class="done-pip"></div></div>
     <div class="day-tab"      id="tab-1" onclick="switchDay(1)">SUN<span class="tab-sub">Upper</span><div class="done-pip"></div></div>
     <div class="day-tab hike-tab" id="tab-2" onclick="switchDay(2)">MON<span class="tab-sub">Le Morne</span><div class="done-pip"></div></div>
-    <div class="day-tab"      id="tab-3" onclick="switchDay(3)">TUE<span class="tab-sub">Water</span><div class="done-pip"></div></div>
-    <div class="day-tab hike-tab" id="tab-4" onclick="switchDay(4)">WED<span class="tab-sub">Piton</span><div class="done-pip"></div></div>
+    <div class="day-tab"      id="tab-3" onclick="switchDay(3)">TUE<span class="tab-sub">Legs</span><div class="done-pip"></div></div>
+    <div class="day-tab"      id="tab-4" onclick="switchDay(4)">WED<span class="tab-sub">Ski+Gym</span><div class="done-pip"></div></div>
     <div class="day-tab"      id="tab-5" onclick="switchDay(5)">THU<span class="tab-sub">Fly</span><div class="done-pip"></div></div>
   </div>
 
@@ -1105,13 +1105,13 @@ body {
       <button class="done-btn" id="dbtn-2" onclick="markComplete(2)">Mark day complete</button>
     </div>
 
-    <!-- ── TUE: WATER ── -->
+    <!-- ── TUE: LOWER BODY GYM ── -->
     <div class="day-panel" id="day-3">
       <div class="day-head">
-        <div class="day-name">Tuesday<br>Water Day</div>
-        <div class="day-badge badge-active">Sport Day</div>
+        <div class="day-name">Tuesday<br>Lower Body</div>
+        <div class="day-badge badge-gym">Gym Day</div>
       </div>
-      <div class="day-sub">Water sports · beach · recover from Le Morne</div>
+      <div class="day-sub">Quads · hamstrings · glutes — legs after Le Morne</div>
 
       <div class="progress-row">
         <div class="progress-track"><div class="progress-fill" id="fill-3" style="width:0%"></div></div>
@@ -1119,61 +1119,138 @@ body {
       </div>
 
       <div class="complete-flash" id="flash-3">
-        <div class="cf-icon">🏄‍♀️</div>
-        <div class="cf-title">Water day done</div>
-        <div class="cf-sub">Active · recovered · ready for Piton</div>
+        <div class="cf-icon">🦵</div>
+        <div class="cf-title">Lower body done</div>
+        <div class="cf-sub">Legs · glutes · done</div>
       </div>
 
-      <div class="passive-card">
-        <div class="passive-icon">🏄‍♀️</div>
-        <div class="passive-title">Active Sport Day</div>
-        <div class="passive-desc">After Le Morne your legs need movement, not rest. Water sports burn 300–600 kcal, tax core and grip without muscle pounding. No gym. Save yourself for Wednesday's Piton.</div>
-      </div>
-
-      <div class="section-label">Tick What You Did</div>
+      <div class="section-label">Warm-Up — 8 min</div>
       <div class="ex-list" data-day="3">
         <div class="ex-row" onclick="toggleEx(this,3)">
           <div class="ex-check"></div>
-          <div class="ex-body"><div class="ex-name">Water skiing / wakeboarding</div><div class="ex-note">Full body — grip, core, legs</div></div>
-          <div class="ex-meta">~500/hr</div>
+          <div class="ex-body"><div class="ex-name">Hip circles, leg swings, glute bridges</div></div>
+          <div class="ex-meta">2 × 10</div>
         </div>
         <div class="ex-row" onclick="toggleEx(this,3)">
           <div class="ex-check"></div>
-          <div class="ex-body"><div class="ex-name">Snorkelling / diving</div><div class="ex-note">Fins load the legs without impact</div></div>
-          <div class="ex-meta">~300/hr</div>
+          <div class="ex-body"><div class="ex-name">Bodyweight squat warm-up</div></div>
+          <div class="ex-meta">2 × 15</div>
+        </div>
+      </div>
+
+      <div class="section-label">Block A — Knee Dominant</div>
+      <div class="ex-list" data-day="3">
+        <div class="ex-row" onclick="toggleEx(this,3)">
+          <div class="ex-check"></div>
+          <div class="ex-body">
+            <div class="ex-name">Squat</div>
+            <div class="ex-note">Main mover — go heavy if available</div>
+            <span class="alt-toggle" onclick="toggleAlts(event,this)">+ alternatives</span>
+            <div class="ex-alts">
+              <div class="alt-item full"><span class="alt-chip">Full</span><span class="alt-text">Barbell back squat or hack squat machine</span></div>
+              <div class="alt-item dbs"><span class="alt-chip">DBs</span><span class="alt-text">DB goblet squat — heavy, pause at bottom</span></div>
+              <div class="alt-item bw"><span class="alt-chip">BW</span><span class="alt-text">Bulgarian split squat — rear foot on chair</span></div>
+            </div>
+          </div>
+          <div class="ex-meta">4 × 6–8</div>
         </div>
         <div class="ex-row" onclick="toggleEx(this,3)">
           <div class="ex-check"></div>
-          <div class="ex-body"><div class="ex-name">Stand-up paddleboard</div><div class="ex-note">Core + balance — underrated</div></div>
-          <div class="ex-meta">~400/hr</div>
+          <div class="ex-body">
+            <div class="ex-name">Leg Press</div>
+            <span class="alt-toggle" onclick="toggleAlts(event,this)">+ alternatives</span>
+            <div class="ex-alts">
+              <div class="alt-item full"><span class="alt-chip">Full</span><span class="alt-text">Leg press machine — wide stance for more glutes</span></div>
+              <div class="alt-item dbs"><span class="alt-chip">DBs</span><span class="alt-text">DB walking lunges — 12 each leg</span></div>
+              <div class="alt-item bw"><span class="alt-chip">BW</span><span class="alt-text">Reverse lunges — step back, control the descent</span></div>
+            </div>
+          </div>
+          <div class="ex-meta">3 × 15</div>
+        </div>
+      </div>
+
+      <div class="section-label">Block B — Hip Dominant</div>
+      <div class="ex-list" data-day="3">
+        <div class="ex-row" onclick="toggleEx(this,3)">
+          <div class="ex-check"></div>
+          <div class="ex-body">
+            <div class="ex-name">Romanian Deadlift</div>
+            <div class="ex-note">3s eccentric · feel hamstrings load fully</div>
+            <span class="alt-toggle" onclick="toggleAlts(event,this)">+ alternatives</span>
+            <div class="ex-alts">
+              <div class="alt-item full"><span class="alt-chip">Full</span><span class="alt-text">Barbell RDL — hinge from hips, not squat</span></div>
+              <div class="alt-item dbs"><span class="alt-chip">DBs</span><span class="alt-text">DB RDL — same cue, slow eccentric</span></div>
+              <div class="alt-item bw"><span class="alt-chip">BW</span><span class="alt-text">Single-leg RDL bodyweight — balance + stretch</span></div>
+            </div>
+          </div>
+          <div class="ex-meta">3 × 10</div>
         </div>
         <div class="ex-row" onclick="toggleEx(this,3)">
           <div class="ex-check"></div>
-          <div class="ex-body"><div class="ex-name">Open water swim</div><div class="ex-note">Current makes it harder than a pool</div></div>
-          <div class="ex-meta">~500/hr</div>
+          <div class="ex-body">
+            <div class="ex-name">Hip Thrust</div>
+            <div class="ex-note">Full squeeze at top · don't rush</div>
+            <span class="alt-toggle" onclick="toggleAlts(event,this)">+ alternatives</span>
+            <div class="ex-alts">
+              <div class="alt-item full"><span class="alt-chip">Full</span><span class="alt-text">Barbell hip thrust on bench — load it up</span></div>
+              <div class="alt-item dbs"><span class="alt-chip">DBs</span><span class="alt-text">DB hip thrust — heavy DB across hips</span></div>
+              <div class="alt-item bw"><span class="alt-chip">BW</span><span class="alt-text">Single-leg glute bridge — 20 reps each, slow</span></div>
+            </div>
+          </div>
+          <div class="ex-meta">4 × 12</div>
+        </div>
+      </div>
+
+      <div class="section-label">Block C — Accessories</div>
+      <div class="ex-list" data-day="3">
+        <div class="ex-row" onclick="toggleEx(this,3)">
+          <div class="ex-check"></div>
+          <div class="ex-body">
+            <div class="ex-name">Leg Curl</div>
+            <span class="alt-toggle" onclick="toggleAlts(event,this)">+ alternatives</span>
+            <div class="ex-alts">
+              <div class="alt-item full"><span class="alt-chip">Full</span><span class="alt-text">Seated or lying leg curl machine</span></div>
+              <div class="alt-item dbs"><span class="alt-chip">DBs</span><span class="alt-text">Nordic curl — anchor feet under DB or bed frame</span></div>
+              <div class="alt-item bw"><span class="alt-chip">BW</span><span class="alt-text">Prone hamstring curl with towel on smooth floor</span></div>
+            </div>
+          </div>
+          <div class="ex-meta">3 × 12</div>
+        </div>
+        <div class="ex-row" onclick="toggleEx(this,3)">
+          <div class="ex-check"></div>
+          <div class="ex-body">
+            <div class="ex-name">Calf Raise</div>
+            <span class="alt-toggle" onclick="toggleAlts(event,this)">+ alternatives</span>
+            <div class="ex-alts">
+              <div class="alt-item full"><span class="alt-chip">Full</span><span class="alt-text">Seated or standing calf raise machine</span></div>
+              <div class="alt-item dbs"><span class="alt-chip">DBs</span><span class="alt-text">DB standing calf raise on a step — single leg</span></div>
+              <div class="alt-item bw"><span class="alt-chip">BW</span><span class="alt-text">Single-leg calf raise on step — slow, full range</span></div>
+            </div>
+          </div>
+          <div class="ex-meta">4 × 20</div>
         </div>
       </div>
 
       <div class="section-label">Nutrition</div>
       <div class="nut-block">
-        <div class="nut-label">Active Day — Flexible</div>
+        <div class="nut-label">Legs Day — Eat Big</div>
         <div class="nut-grid">
-          <div class="nut-cell"><div class="nut-val">2,300</div><div class="nut-key">kcal</div></div>
+          <div class="nut-cell"><div class="nut-val">2,500</div><div class="nut-key">kcal</div></div>
           <div class="nut-cell"><div class="nut-val">140g</div><div class="nut-key">protein</div></div>
-          <div class="nut-cell"><div class="nut-val">3L+</div><div class="nut-key">water</div></div>
+          <div class="nut-cell"><div class="nut-val">carb up</div><div class="nut-key">post gym</div></div>
         </div>
       </div>
 
       <button class="done-btn" id="dbtn-3" onclick="markComplete(3)">Mark day complete</button>
     </div>
 
-    <!-- ── WED: PITON ── -->
+    <!-- ── WED: WATERSKI + GYM ── -->
     <div class="day-panel" id="day-4">
       <div class="day-head">
-        <div class="day-name">Wednesday<br>Piton Noir</div>
-        <div class="day-badge badge-hike">Hike Day</div>
+        <div class="day-name">Wednesday<br>Ski + Gym</div>
+        <div class="day-badge badge-gym">Ski · Gym</div>
       </div>
-      <div class="day-sub">828m — Mauritius highest · rope ascent · 3.5–4h</div>
+      <div class="day-sub">Waterski first · short upper + core gym after</div>
 
       <div class="progress-row">
         <div class="progress-track"><div class="progress-fill" id="fill-4" style="width:0%"></div></div>
@@ -1181,51 +1258,99 @@ body {
       </div>
 
       <div class="complete-flash" id="flash-4">
-        <div class="cf-icon">🗻</div>
-        <div class="cf-title">Highest peak done</div>
-        <div class="cf-sub">828m · Mauritius top · go enjoy your last night</div>
+        <div class="cf-icon">🎿</div>
+        <div class="cf-title">Ski + gym done</div>
+        <div class="cf-sub">Last session · go enjoy tonight</div>
       </div>
 
-      <div class="hike-card">
-        <div class="hike-card-name">Piton de la Petite Rivière Noire — Black River Peak</div>
-        <div class="hike-grid">
-          <div class="hike-stat"><div class="hike-val">6.2km</div><div class="hike-key">Round trip</div></div>
-          <div class="hike-stat"><div class="hike-val">828m</div><div class="hike-key">Summit</div></div>
-          <div class="hike-stat"><div class="hike-val">3.5–4h</div><div class="hike-key">Total time</div></div>
-        </div>
-        <div class="hike-desc">Mauritius's highest peak in Black River Gorges NP. Shaded rainforest path first, then steep rope-assisted final ascent. Trailhead at Gorges Viewpoint on B102/B103. Well marked. Trail shoes essential — muddy after rain.</div>
-      </div>
-
-      <div class="section-label">Pre-Hike</div>
+      <div class="section-label">Morning — Waterskiing</div>
       <div class="ex-list" data-day="4">
         <div class="ex-row" onclick="toggleEx(this,4)">
           <div class="ex-check"></div>
-          <div class="ex-body"><div class="ex-name">Breakfast — carbs + protein, before 8am</div></div>
-          <div class="ex-meta">essential</div>
-        </div>
-        <div class="ex-row" onclick="toggleEx(this,4)">
-          <div class="ex-check"></div>
-          <div class="ex-body"><div class="ex-name">Pack: 1.5L water, snack, trail shoes</div></div>
-          <div class="ex-meta">kit</div>
+          <div class="ex-body">
+            <div class="ex-name">Waterskiing session</div>
+            <div class="ex-note">Full body — grip, core, legs, balance. Arms and shoulders will be taxed. Do this before gym, not after.</div>
+          </div>
+          <div class="ex-meta">~500/hr</div>
         </div>
       </div>
 
-      <div class="section-label">On The Trail</div>
+      <div class="section-label">Afternoon — Gym (Short · ~40 min)</div>
       <div class="ex-list" data-day="4">
         <div class="ex-row" onclick="toggleEx(this,4)">
           <div class="ex-check"></div>
-          <div class="ex-body"><div class="ex-name">Forest section — shaded, gentle climb</div><div class="ex-note">Piton Saint Denis viewpoint has great Le Morne views</div></div>
-          <div class="ex-meta">~50 min</div>
+          <div class="ex-body">
+            <div class="ex-name">Overhead Press</div>
+            <div class="ex-note">Shoulders pre-fatigued from skiing — keep weight moderate</div>
+            <span class="alt-toggle" onclick="toggleAlts(event,this)">+ alternatives</span>
+            <div class="ex-alts">
+              <div class="alt-item full"><span class="alt-chip">Full</span><span class="alt-text">Seated barbell OHP or Smith machine</span></div>
+              <div class="alt-item dbs"><span class="alt-chip">DBs</span><span class="alt-text">Seated DB shoulder press</span></div>
+              <div class="alt-item bw"><span class="alt-chip">BW</span><span class="alt-text">Pike push-ups — feet elevated on chair</span></div>
+            </div>
+          </div>
+          <div class="ex-meta">3 × 10</div>
         </div>
         <div class="ex-row" onclick="toggleEx(this,4)">
           <div class="ex-check"></div>
-          <div class="ex-body"><div class="ex-name">Final ascent — steep, rope-assisted</div><div class="ex-note">Orange markers = summit. Yellow = gorge (wrong way).</div></div>
-          <div class="ex-meta">~40 min</div>
+          <div class="ex-body">
+            <div class="ex-name">Lateral Raise</div>
+            <div class="ex-note">3s up, 3s down — go lighter than usual</div>
+            <span class="alt-toggle" onclick="toggleAlts(event,this)">+ alternatives</span>
+            <div class="ex-alts">
+              <div class="alt-item full"><span class="alt-chip">Full</span><span class="alt-text">Cable lateral raise — constant tension</span></div>
+              <div class="alt-item dbs"><span class="alt-chip">DBs</span><span class="alt-text">DB lateral raise — slow tempo</span></div>
+              <div class="alt-item bw"><span class="alt-chip">BW</span><span class="alt-text">Water bottle raise — slow enough to burn</span></div>
+            </div>
+          </div>
+          <div class="ex-meta">3 × 15</div>
         </div>
         <div class="ex-row" onclick="toggleEx(this,4)">
           <div class="ex-check"></div>
-          <div class="ex-body"><div class="ex-name">Summit — 360° view of Mauritius</div><div class="ex-note">Le Morne, west coast, Tamarin, gorge waterfalls</div></div>
-          <div class="ex-meta">enjoy</div>
+          <div class="ex-body">
+            <div class="ex-name">Lat Pulldown / Pull-Up</div>
+            <div class="ex-note">No chest press today — grip and shoulders already worked</div>
+            <span class="alt-toggle" onclick="toggleAlts(event,this)">+ alternatives</span>
+            <div class="ex-alts">
+              <div class="alt-item full"><span class="alt-chip">Full</span><span class="alt-text">Lat pulldown machine</span></div>
+              <div class="alt-item dbs"><span class="alt-chip">DBs</span><span class="alt-text">Single-arm DB row — vertical torso</span></div>
+              <div class="alt-item bw"><span class="alt-chip">BW</span><span class="alt-text">Pull-ups or inverted row under table</span></div>
+            </div>
+          </div>
+          <div class="ex-meta">3 × 10</div>
+        </div>
+        <div class="ex-row" onclick="toggleEx(this,4)">
+          <div class="ex-check"></div>
+          <div class="ex-body">
+            <div class="ex-name">Face Pull / Rear Delt</div>
+            <div class="ex-note">Shoulder health — always worth doing after ski</div>
+            <span class="alt-toggle" onclick="toggleAlts(event,this)">+ alternatives</span>
+            <div class="ex-alts">
+              <div class="alt-item full"><span class="alt-chip">Full</span><span class="alt-text">Cable face pull at head height</span></div>
+              <div class="alt-item dbs"><span class="alt-chip">DBs</span><span class="alt-text">Prone rear delt fly on incline bench</span></div>
+              <div class="alt-item bw"><span class="alt-chip">BW</span><span class="alt-text">Towel row against post — squeeze rear delts</span></div>
+            </div>
+          </div>
+          <div class="ex-meta">3 × 15</div>
+        </div>
+      </div>
+
+      <div class="section-label">Core Circuit — 3 rounds</div>
+      <div class="ex-list" data-day="4">
+        <div class="ex-row" onclick="toggleEx(this,4)">
+          <div class="ex-check"></div>
+          <div class="ex-body"><div class="ex-name">Plank hold</div></div>
+          <div class="ex-meta">45s</div>
+        </div>
+        <div class="ex-row" onclick="toggleEx(this,4)">
+          <div class="ex-check"></div>
+          <div class="ex-body"><div class="ex-name">Dead bug</div><div class="ex-note">Opposite arm + leg, slow and controlled</div></div>
+          <div class="ex-meta">12 /side</div>
+        </div>
+        <div class="ex-row" onclick="toggleEx(this,4)">
+          <div class="ex-check"></div>
+          <div class="ex-body"><div class="ex-name">Hollow body hold</div><div class="ex-note">Lower back pressed down, arms overhead</div></div>
+          <div class="ex-meta">30s</div>
         </div>
       </div>
 
@@ -1245,11 +1370,11 @@ body {
 
       <div class="section-label">Nutrition</div>
       <div class="nut-block">
-        <div class="nut-label">Hike Day — Eat Freely</div>
+        <div class="nut-label">Ski + Gym — Active Day</div>
         <div class="nut-grid">
-          <div class="nut-cell"><div class="nut-val">2,600</div><div class="nut-key">kcal</div></div>
+          <div class="nut-cell"><div class="nut-val">2,400</div><div class="nut-key">kcal</div></div>
           <div class="nut-cell"><div class="nut-val">140g</div><div class="nut-key">protein</div></div>
-          <div class="nut-cell"><div class="nut-val">last night</div><div class="nut-key">relax</div></div>
+          <div class="nut-cell"><div class="nut-val">last night</div><div class="nut-key">enjoy</div></div>
         </div>
       </div>
 
@@ -1278,7 +1403,7 @@ body {
       <div class="passive-card">
         <div class="passive-icon">✈️</div>
         <div class="passive-title">Every Day Was Training</div>
-        <div class="passive-desc">Gym Sunday. Le Morne Monday. Water Tuesday. Piton Wednesday. Protein at 140g throughout. That's the most active week most people have all year — and you did it on holiday, eating well. Body composition holds or improves. The scale might be up from glycogen — that's not fat.</div>
+        <div class="passive-desc">Gym Sunday. Le Morne Monday. Legs gym Tuesday. Waterski + gym Wednesday. Protein at 140g throughout. That's the most active week most people have all year — and you did it on holiday, eating well. Body composition holds or improves. The scale might be up from glycogen — that's not fat.</div>
       </div>
 
       <div class="section-label">Before Checkout</div>
@@ -1335,18 +1460,18 @@ body {
     <div class="ov-row" id="ovr-3" onclick="goToDay(3)">
       <div class="ov-day">TUE</div>
       <div class="ov-info">
-        <div class="ov-name">Water Sports Day</div>
-        <div class="ov-sub">This is the workout · active Le Morne recovery</div>
+        <div class="ov-name">Lower Body — Gym</div>
+        <div class="ov-sub">Squat · RDL · Hip thrust · Leg curl</div>
       </div>
-      <div class="ov-dot dot-active" id="ovd-3"></div>
+      <div class="ov-dot dot-gym" id="ovd-3"></div>
     </div>
     <div class="ov-row" id="ovr-4" onclick="goToDay(4)">
       <div class="ov-day">WED</div>
       <div class="ov-info">
-        <div class="ov-name">Piton de la Petite Rivière Noire</div>
-        <div class="ov-sub">6.2km · 828m peak · Mauritius highest · 3.5–4h</div>
+        <div class="ov-name">Waterski + Short Gym</div>
+        <div class="ov-sub">Ski first · shoulders · pull · core · last night</div>
       </div>
-      <div class="ov-dot dot-hike" id="ovd-4"></div>
+      <div class="ov-dot dot-gym" id="ovd-4"></div>
     </div>
     <div class="ov-row" id="ovr-5" onclick="goToDay(5)">
       <div class="ov-day">THU</div>
